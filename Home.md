@@ -1,1 +1,3 @@
-Welcome to the slotbook-api wiki!
+Implementation of the API for slotbook (http://slotbook.me)
+
+[API documentation](https://github.com/bilberry-solutions/slotbook-api/wiki/API)
