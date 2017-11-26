@@ -1,3 +1,4 @@
-1. 1
-2. 2
-3. 3
+# Issues
+1. Setup the project stub
+2. Initial version of the documentation
+3. Understand the build process
