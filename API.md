@@ -16,7 +16,7 @@
 | PUT | /api/users/:userId | 202 | | Update an information about specific user |
 | DELETE | /api/users/:userId | 202 | | Delete specific user |
 
-# Company
+# User
 | Http Method | URI | Return code | Return type | Comments |
 |---|---|---|---|---|
 | GET | /api/users | 200 | Collection of **User** | Return an information about all users |
