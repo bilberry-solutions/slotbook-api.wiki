@@ -7,15 +7,6 @@
 | PUT | /api/companies/:companyId | 202 | | Update an information about specific company |
 | DELETE | /api/companies/:companyId | 202 | | Delete specific company |
 
-# Company
-| Http Method | URI | Return code | Return type | Comments |
-|---|---|---|---|---|
-| GET | /api/users | 200 | Collection of **User** | Return an information about all users |
-| GET | /api/users/:userId | 200 | **User** | Return an information about specific user |
-| POST | /api/users | 202 | | Create a new user |
-| PUT | /api/users/:userId | 202 | | Update an information about specific user |
-| DELETE | /api/users/:userId | 202 | | Delete specific user |
-
 # User
 | Http Method | URI | Return code | Return type | Comments |
 |---|---|---|---|---|
